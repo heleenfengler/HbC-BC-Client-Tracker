@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T17:44:44.196Z",
+  "generatedAt": "2026-12-12T16:37:10.534Z",
   "note": "Placeholder: live Apps Script fetch failed in CI. See bundleFetchError. Remove HBC_PLACEHOLDER_ON_FETCH_ERROR when fixed.",
   "metadata": {
     "rows": [
       {
         "Key": "LastRefreshed_SAST",
-        "Value": "2026-12-11 17:44:44 (placeholder)"
+        "Value": "2026-12-12 16:37:10 (placeholder)"
       },
       {
         "Key": "LATEST_VERSION",
